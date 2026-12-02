@@ -1,7 +1,7 @@
 import { fileURLToPath, URL } from 'node:url'
 
-import type { UserConfig } from 'vite-plus'
 import { defineConfig, lazyPlugins } from 'vite-plus'
+import type { UserConfig } from 'vite-plus'
 
 export default defineConfig({
   plugins: lazyPlugins((async () => {

@@ -1,6 +1,6 @@
 import { db, type PluginArchiveDB } from '@delta-comic/db'
-import type { Raw } from 'vue'
 import { shallowReactive, shallowRef } from 'vue'
+import type { Raw } from 'vue'
 
 import { translatePluginText } from '@/i18n'
 import type { PluginConfig } from '@/plugin'
