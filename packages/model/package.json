@@ -37,6 +37,7 @@
   },
   "devDependencies": {
     "@typescript/native-preview": "catalog:",
+    "typescript": "7.1.0-beta",
     "vite-plus": "catalog:"
   },
   "peerDependencies": {

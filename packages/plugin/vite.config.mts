@@ -14,7 +14,7 @@ export default defineConfig({
     },
     entry: ['./lib/index.ts', './vite/index.ts'],
     alias: { '@': './lib' },
-    dts: { tsconfig: './tsconfig.app.json', generator: 'tsgo' },
+    dts: { tsconfig: './tsconfig.app.json', generator: 'tsc' },
     sourcemap: true,
   },
   resolve: { alias: { '@': fileURLToPath(new URL('./lib', import.meta.url)) } },
