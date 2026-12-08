@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { pluginRuntime } from '@delta-comic/plugin'
 import { type MenuOption, NIcon } from 'naive-ui'
-import type { Component } from 'vue'
 import { computed, h, shallowRef } from 'vue'
+import type { Component } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRouter } from 'vue-router'
 

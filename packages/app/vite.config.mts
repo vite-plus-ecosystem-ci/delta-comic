@@ -2,8 +2,8 @@ import { fileURLToPath, URL } from 'node:url'
 
 import browserslist from 'browserslist'
 import { browserslistToTargets } from 'lightningcss'
-import type { UserConfig } from 'vite-plus'
 import { defineConfig, lazyPlugins } from 'vite-plus'
+import type { UserConfig } from 'vite-plus'
 
 const host = process.env.TAURI_DEV_HOST
 

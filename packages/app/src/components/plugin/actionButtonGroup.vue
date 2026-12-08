@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { DBUtils, PluginArchiveDB } from '@delta-comic/db'
 import { NIcon } from 'naive-ui'
-import type { Component } from 'vue'
 import { shallowRef } from 'vue'
+import type { Component } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 import { Icons } from '@/icons'
