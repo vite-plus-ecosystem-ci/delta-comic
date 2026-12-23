@@ -4,6 +4,7 @@ import { validRange } from 'semver'
 
 import { AppError } from '@/shared/errors'
 
+import { SERVER_PLUGIN_API_VERSION } from '../../../lib/plugin'
 import type {
   ServerPluginConfig,
   ServerPluginConfigField,
@@ -12,7 +13,6 @@ import type {
   ServerPluginManifest,
   ServerPluginRuntime,
 } from '../../../lib/plugin'
-import { SERVER_PLUGIN_API_VERSION } from '../../../lib/plugin'
 
 export const pluginIdPattern = '^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)*$'
 const versionPattern = '^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$'
