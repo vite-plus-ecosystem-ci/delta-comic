@@ -36,9 +36,9 @@
     "@types/node": "catalog:",
     "@types/semver": "catalog:",
     "@typescript/native-preview": "catalog:",
+    "typescript": "7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "vitest": "catalog:",
     "wrangler": "catalog:"
   },
   "peerDependencies": {
